@@ -72,7 +72,7 @@ export const saddle: ProductData = {
     { title: "Packing flexibility", text: "Works as a standalone support or as part of a complete packing solution." },
   ],
   next: { label: "Furniture Wood", href: "/products/furniture-wood" },
-  typesImage: { src: "/saddle-construction-open.jpg", alt: "Curved timber equipment saddle with a second saddle behind it in a warehouse" },
+  typesImage: { src: "/saddle-construction-open.jpg", alt: "Nested curved timber saddles of different sizes in a timber warehouse" },
 };
 
 export const furnitureWood: ProductData = {
